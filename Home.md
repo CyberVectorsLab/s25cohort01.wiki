@@ -4,11 +4,14 @@ Welcome to the Wiki for **S25 Cohort 01**. This Wiki will be used to organize an
 
 ## Table of Contents
 - [Overview](#overview)
+  - [Objectives](#objectives)
+  - [Expected Outcomes](#expected-outcomes)
 - [Schedule](#schedule)
+  - [Weekly Sessions](#weekly-sessions)
+  - [Guest Lectures](#guest-lectures)
 - [Projects](#projects)
 - [Resources](#resources)
 - [Contact](#contact)
-
 ## Overview
 This cohort is focused on IIoT lab setups, hands-on exercises, and building a knowledge hub for content-related work.
 
